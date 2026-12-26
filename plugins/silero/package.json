@@ -44,7 +44,7 @@
   },
   "dependencies": {
     "onnxruntime-node": "1.31.1",
-    "ws": "^8.22.0"
+    "ws": "^8.23.0"
   },
   "peerDependencies": {
     "@livekit/agents": "workspace:*",
